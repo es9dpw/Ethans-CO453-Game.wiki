@@ -29,7 +29,7 @@ This is a game where you control the character to collect the items to powerup a
 ![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/After_Time.png)
 ### After Killing All Enemies and Moving To Next Wave
 ![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Next_Wave.png)
-### After Winning the Game
+### After Killing All Enemies in the 5th Wave and Winning the Game
 ![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Won.png)
 ### Black Box Tests on Movement Keys
 | Test | Data | Expected Result | Actual Result | Comment |
