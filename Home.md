@@ -11,28 +11,26 @@ This is a game where you control the character to collect the items to powerup a
 * The player controls the character, the items are randomly spawned in the world to be gathered by the character and the Wall, Square, StarterSquare and ClosedStarterSquare act as the boundaries/walls.
 * The two enemy classes are used in different ways, the OuterEnemy moves around the edge of the world whereas the innerEnemy moves around the inside of the world
 ## Testing
-### Beginning With 0 Score, 3 Lives and Explanation Text
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Score_%26_Text_Test_Before.png)
-### After Eating a Worm and Gaining 100 Score
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Score_%26_Text_Test_After.png)
-### Before Hitting a Lobster
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_Before.png)
-### After Hitting a Lobster and Losing a life
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lives_Test_After.png)
-### After Losing All Lives and Losing the Game
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Lose_Screen.png)
-### After Gaining 1000 Score and 2 Worms Spawn at a Time and a 2nd Lobster Spawns
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/2_Worms_%26_Lobsters.png)
-### After Gaining 2000 Score and a 3rd Lobster Spawns
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Lobsters.png)
-### After Gaining 2600 Score and 3 Worms Spawn at a Time
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/3_Worms.png)
-### After Gaining 3000 Score and a 4th Lobster Spawns
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/4_Lobsters.png)
-### After Gaining 4000 Score and a 5th Lobster Spawns
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/5_Lobsters.png)
-### After Gaining 5000 Score and the Player Winning the Game
-![](https://github.com/es9dpw/Ethan-Smith-CO452-PR1-Crab-Game/blob/main/Wiki_Images/Win_Screen.png)
+### Game Start
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Game_Start.png)
+### After Leaving Starting Area
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Start_Exit.png)
+### After Taking Damage
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Damage_Taken.png)
+### Losing the Game
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Lose.png)
+### After Collecting an Item
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/After_Item.png)
+### After Collecting 3 Items and Powering Up
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/After_Item3.png)
+### After Killing an Enemy
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/After_Kill.png)
+### After Power Up Time Runs Out
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/After_Time.png)
+### After Killing All Enemies and Moving To Next Wave
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Next_Wave.png)
+### After Winning the Game
+![](https://github.com/es9dpw/Ethans-CO453-Game/blob/main/Testing%20Screenshots/Won.png)
 ### Black Box Tests on Movement Keys
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
